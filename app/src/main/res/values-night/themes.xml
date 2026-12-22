@@ -1,0 +1,20 @@
+<resources xmlns:tools="http://schemas.android.com/tools">
+    <!-- Base application theme. -->
+    <style name="Base.Theme.Lab_5" parent="Theme.Material3.DayNight.NoActionBar">
+        <!-- Customize your dark theme here. -->
+        <!-- <item name="colorPrimary">@color/my_dark_primary</item> -->
+        <item name="windowActionModeOverlay">true</item>
+        <item name="actionModeBackground">@color/toolbar_blue</item>
+        <item name="actionBarTheme">@style/ThemeOverlay.AppCompat.Dark.ActionBar</item>
+        <item name="actionBarPopupTheme">@style/ThemeOverlay.AppCompat.Light</item>
+        <item name="actionModeStyle">@style/Widget.Lab.ActionMode</item>
+    </style>
+    <style name="Widget.Lab.ActionMode" parent="Widget.AppCompat.ActionMode">
+        <item name="background">@color/toolbar_blue</item>
+        <item name="titleTextStyle">@style/TextAppearance.Lab.ActionModeTitle</item>
+    </style>
+
+    <style name="TextAppearance.Lab.ActionModeTitle" parent="TextAppearance.AppCompat.Widget.ActionMode.Title">
+        <item name="android:textColor">#FFFFFF</item>
+    </style>
+</resources>

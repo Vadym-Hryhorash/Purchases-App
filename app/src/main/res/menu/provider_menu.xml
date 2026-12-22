@@ -1,0 +1,13 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item android:id="@+id/provider_calendar" android:title="Calendar" />
+    <item android:id="@+id/provider_contacts" android:title="Contact lists" />
+    <item android:id="@+id/provider_user_dictionary" android:title="UserDictionary" />
+    <item android:id="@+id/provider_call_logs" android:title="Call logs" />
+    <item android:id="@+id/provider_alarm_clock" android:title="AlarmClock" />
+    <item android:id="@+id/provider_audio" android:title="Audio" />
+    <item android:id="@+id/provider_video" android:title="Video" />
+    <item android:id="@+id/provider_images" android:title="Images" />
+    <item android:id="@+id/provider_settings" android:title="Settings" />
+    <item android:id="@+id/provider_browser" android:title="Browser" />
+</menu>

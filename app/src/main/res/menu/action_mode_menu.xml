@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto">
+    <item
+        android:id="@+id/cab_show"
+        android:title="Вивести вибраний елемент"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/cab_sort_asc"
+        android:title="Сортувати у прямому напрямку"
+        app:showAsAction="never" />
+    <item
+        android:id="@+id/cab_sort_desc"
+        android:title="Сортувати у оберненому напрямку"
+        app:showAsAction="never" />
+</menu>

@@ -1,0 +1,16 @@
+<?xml version="1.0" encoding="utf-8"?>
+<menu xmlns:android="http://schemas.android.com/apk/res/android">
+    <item
+        android:id="@+id/menu_db"
+        android:title="Робота з таблицею БД">
+        <menu>
+            <item android:id="@+id/db_show_all" android:title="Вивести всі рядки таблиці БД" />
+            <item android:id="@+id/db_add" android:title="Додати новий рядок у таблицю" />
+            <item android:id="@+id/db_delete" android:title="Видалити рядок з таблиці" />
+            <item android:id="@+id/db_delete_all" android:title="Видалити всі рядки таблиці" />
+        </menu>
+    </item>
+    <item
+        android:id="@+id/menu_exit"
+        android:title="Вихід" />
+</menu>
